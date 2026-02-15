@@ -1,0 +1,78 @@
+{
+    "main": [
+        {
+            "function": "component",
+            "params": {
+                "id": "arrival_base"
+            }
+        },
+        {
+            "function": "component",
+            "params": {
+                "id": "standback"
+            }
+        },
+        {
+            "function": "component",
+            "params": {
+                "id": "stopping_pattern"
+            }
+        }
+    ],
+    "arrival_base": [
+        "mamonaku",
+        "platform{platform}",
+        "ni",
+        "{dest}",
+        "boundfor",
+        {
+            "function": "component",
+            "params": {
+                "id": "train_type"
+            }
+        },
+        "ga",
+        "{cars}car",
+        "de",
+        "mairimasu"
+    ],
+    "train_type": [
+        {
+            "function": "switch",
+            "params": {
+                "variable": "type",
+                "cases": {
+                    "ltdexp": ["ltdexp"],
+                    "exp": ["exp"],
+                    "local": ["local"],
+                    "default": ["local"]
+                }
+            }
+        }
+    ],
+    "standback": [
+        "standbackyellowline"
+    ],
+    "stopping_pattern": [
+        "callingat",
+        {
+            "function": "loop",
+            "params": {
+                "list_var": "stations",
+                "item_template": [
+                    "{item.name}",
+                    {
+                        "function": "switch",
+                        "params": {
+                            "variable": "item.is_last",
+                            "cases": {
+                                "true": ["desu"],
+                                "false": []
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config files (keep .example files)
+config/audio.json
+config/device.json
+config/server.json
+config/template.json
+config/audios/*.wav
+config/audios/*.mp3
+
+# Test files and outputs
+test_*
+.pytest_cache/
+*.pdf
+htmlcov/
+.coverage
+.tox/
+!test_*.py
+!test_README.md
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak

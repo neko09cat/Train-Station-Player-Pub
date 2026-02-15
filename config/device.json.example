@@ -1,0 +1,12 @@
+{
+    "platforms": {
+        "1": {
+            "keyword": "Speaker",
+            "note": "1番線：ホーム"
+        },
+        "2": {
+            "keyword": "Headphones",
+            "note": "2番線：ホーム"
+        }
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "parts": [
+        {
+            "id": "station_a",
+            "text": "A駅",
+            "audio": "station_a.wav"
+        },
+        {
+            "id": "station_b",
+            "text": "B駅",
+            "audio": "station_b.wav"
+        },
+        {
+            "id": "mamonaku",
+            "text": "まもなく",
+            "audio": "mamonaku.wav"
+        },
+        {
+            "id": "platform1",
+            "text": "1番線",
+            "audio": "platform1.wav"
+        },
+        {
+            "id": "platform2",
+            "text": "2番線",
+            "audio": "platform2.wav"
+        },
+        {
+            "id": "ni",
+            "text": "に",
+            "audio": "ni.wav"
+        },
+        {
+            "id": "boundfor",
+            "text": "行き",
+            "audio": "boundfor.wav"
+        },
+        {
+            "id": "local",
+            "text": "普通電車",
+            "audio": "local.wav"
+        },
+        {
+            "id": "exp",
+            "text": "急行",
+            "audio": "exp.wav"
+        },
+        {
+            "id": "ltdexp",
+            "text": "特急",
+            "audio": "ltdexp.wav"
+        },
+        {
+            "id": "ga",
+            "text": "が",
+            "audio": "ga.wav"
+        },
+        {
+            "id": "4car",
+            "text": "4両",
+            "audio": "4car.wav"
+        },
+        {
+            "id": "6car",
+            "text": "6両",
+            "audio": "6car.wav"
+        },
+        {
+            "id": "de",
+            "text": "で",
+            "audio": "de.wav"
+        },
+        {
+            "id": "mairimasu",
+            "text": "まいります",
+            "audio": "mairimasu.wav"
+        },
+        {
+            "id": "standbackyellowline",
+            "text": "黄色い線までお下がりください",
+            "audio": "standbackyellowline.wav"
+        },
+        {
+            "id": "callingat",
+            "text": "停車駅は",
+            "audio": "callingat.wav"
+        },
+        {
+            "id": "desu",
+            "text": "です",
+            "audio": "desu.wav"
+        }
+    ]
+}
