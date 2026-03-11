@@ -5,19 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.1.0] - 2026-03-11
 
 ### Added
 
-- 今後追加予定の機能がここに記載されます
+- キューで追加後2分経過時に破棄する機能を追加
 
 ### Changed
 
-- 今後変更される機能がここに記載されます
+- キューの追加仕様を優先度が低い場合に破棄ではなく後部への追加に変更
+- 割り込み時に破棄ではなく後部への追加に変更
 
 ### Fixed
 
-- 今後修正されるバグがここに記載されます
+- キュー機能の動作不良を修正
 
 ## [1.0.0] - 2026-02-15
 

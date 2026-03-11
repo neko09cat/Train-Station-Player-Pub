@@ -4,6 +4,7 @@ import json
 import fastapi
 from pydantic import BaseModel, Field
 from typing import Optional, Any
+import asyncio
 
 class BroadcastRequest(BaseModel):
     platform_id: int = Field(..., description="プラットフォームID（1番ホーム、2番ホームなど）")
@@ -33,8 +34,18 @@ def main():
 
     # BroadcastPlayerを一度だけ初期化
     broadcast_player = player.BroadcastPlayer()
+
+    from contextlib import asynccontextmanager
+
+    @asynccontextmanager
+    async def lifespan(app: fastapi.FastAPI):
+        for pid in broadcast_player.platforms.keys():
+            asyncio.create_task(broadcast_player._worker(pid))
+        print("✅ BroadcastPlayer workers started")
+        yield
+
     
-    app = fastapi.FastAPI()
+    app = fastapi.FastAPI(lifespan=lifespan)
 
     @app.get("/")
     async def root():
